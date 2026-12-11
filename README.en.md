@@ -29,7 +29,7 @@ On top of the 0.7.2 opponent scanning, reference and popular moves, this build a
 
 It also asks for an accessibility service that **only performs fixed-coordinate taps and never reads screen text**. Low-confidence fields are marked as "to confirm" instead of being filled silently. Recognition still runs on your phone; captured frames are not saved or uploaded.
 
-Note: this is a development debug build and its internal version name still reads `0.9.0`. It uses the same package ID as 0.7.2 but a different signature, so it cannot install over 0.7.2 directly. If Android reports a signature conflict, back up and uninstall the old version first (this clears local favorites and settings).
+Note: this is a development debug build. Its internal version name is now `0.10.0` (versionCode 22). It uses the same package ID as 0.7.2 but a different signature, so it cannot install over 0.7.2 directly. If Android reports a signature conflict, back up and uninstall the old version first (this clears local favorites and settings).
 
 ## Install
 
