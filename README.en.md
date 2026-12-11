@@ -4,9 +4,9 @@
 
 TypeDex is an unofficial Android companion for Pokémon Champions, now available for early testing. Wait for the game screen to settle, tap **Scan** in the overlay, and check the opponent’s base type weaknesses. In a doubles battle, you can also see the four most popular moves for each active opponent.
 
-[Download the 0.7.2 trial APK](https://github.com/Rexng17/pokemon-companion-android/raw/refs/tags/v0.7.2/downloads/pokemon-companion-0.7.2.apk) · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v0.7.2) · [Send feedback](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [简体中文](README.md)
+[Download the 0.10.0 debug APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [Release notes](releases/0.10.0.md) · [Download the 0.7.2 trial APK](https://github.com/Rexng17/pokemon-companion-android/raw/refs/tags/v0.7.2/downloads/pokemon-companion-0.7.2.apk) · [Send feedback](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [简体中文](README.md)
 
-**Android 8.0+ · About 3.7 MB · Free to try · No account or API key required**
+**Android 8.0+ · Free to try · No account or API key required · 0.7.2 about 3.7 MB / 0.10.0 debug build about 46 MB**
 
 ## What it does
 
@@ -20,6 +20,16 @@ TypeDex is an unofficial Android companion for Pokémon Champions, now available
 Recognition and type lookups run on your phone. Captured frames are processed in memory without being saved or uploaded. Drag the title to move the overlay and pinch with two fingers to resize it. The interface supports English and Simplified Chinese.
 
 **Current scan calibration is for three Chinese landscape game layouts. English UI support does not mean English game screenshots have been validated.** Manual lookups work in either UI language.
+
+## 0.10.0 debug build (work in progress)
+
+[Download APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [SHA-256 checksum](downloads/TypeDex-0.10.0-auto-register-debug.apk.sha256) · [Full release notes](releases/0.10.0.md)
+
+On top of the 0.7.2 opponent scanning, reference and popular moves, this build adds **Auto-register 6**: on the box / held-item screen, one tap reads all six of your Pokémon's stat points, four moves, ability, form and nature arrows, then writes them into the damage calculator. A bundled ML Kit Chinese OCR model is included, so the APK grows to about 46 MB.
+
+It also asks for an accessibility service that **only performs fixed-coordinate taps and never reads screen text**. Low-confidence fields are marked as "to confirm" instead of being filled silently. Recognition still runs on your phone; captured frames are not saved or uploaded.
+
+Note: this is a development debug build and its internal version name still reads `0.9.0`. It uses the same package ID as 0.7.2 but a different signature, so it cannot install over 0.7.2 directly. If Android reports a signature conflict, back up and uninstall the old version first (this clears local favorites and settings).
 
 ## Install
 

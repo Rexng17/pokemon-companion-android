@@ -4,9 +4,9 @@
 
 一款正在邀请玩家试用的非官方 Android 小工具：等游戏画面停稳，点一下悬浮窗上的「识别」，就能查看对手的基础属性弱点；对战时还可以参考双打热门招式 Top 4。
 
-[下载 0.7.2 试用版 APK](https://github.com/Rexng17/pokemon-companion-android/raw/refs/tags/v0.7.2/downloads/pokemon-companion-0.7.2.apk) · [版本说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v0.7.2) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
+[下载 0.10.0 调试包 APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [版本说明](releases/0.10.0.md) · [下载 0.7.2 试用版 APK](https://github.com/Rexng17/pokemon-companion-android/raw/refs/tags/v0.7.2/downloads/pokemon-companion-0.7.2.apk) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
 
-**Android 8.0 及以上 · 约 3.7 MB · 免费试用 · 无需注册或填写 API Key**
+**Android 8.0 及以上 · 免费试用 · 无需注册或填写 API Key · 0.7.2 约 3.7 MB / 0.10.0 调试包约 46 MB**
 
 ## 能帮你做什么
 
@@ -18,6 +18,16 @@
 | 识别有误 | 点卡片更正宝可梦，也可以直接选择一到两种属性计算弱点 |
 
 识别和图鉴查询在手机本地完成，截图不会保存或上传。浮窗可以拖动标题移动，也可以双指捏合缩放，尽量避开游戏操作区。界面支持简体中文和 English。
+
+## 0.10.0 调试包（开发中）
+
+[下载 APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [SHA-256 校验文件](downloads/TypeDex-0.10.0-auto-register-debug.apk.sha256) · [完整更新说明](releases/0.10.0.md)
+
+在 0.7.2 的对手弱点识别、图鉴与热门招式基础上，新增「自动登记 6 只」：在盒子 / 持有物页面点一次，读取我方 6 只队员的加点、4 招、特性、形态和性格箭头，写进伤害计算器。包内附带 ML Kit 中文 OCR 模型，所以体积增至约 46 MB。
+
+使用时需要额外开启一个**仅执行固定坐标点击、不读取界面文字**的无障碍服务；低置信字段会标为「待确认」，不会静默填入。识别仍在本机完成，截图不保存、不上传。
+
+注意：这是开发中的调试包，内部版本名仍显示 `0.9.0`；包名与 0.7.2 相同，但签名不同，不能直接覆盖安装，遇到签名冲突请先卸载旧版（会清除本地收藏与设置）。
 
 ## 下载与安装
 
