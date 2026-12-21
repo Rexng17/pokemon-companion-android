@@ -4,6 +4,8 @@
 
 **[下载 1.2.3 预览版 APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk)**　[更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.3) · [SHA-256 校验](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk.sha256) · [English](README.en.md)
 
+夸克链接：https://pan.quark.cn/s/1c5845cc69ce
+
 Android 8.0 及以上 · 约 45.1 MiB · 安装后显示为「弱点图鉴测试版」。已安装同签名预览版可直接覆盖更新，无需卸载。
 
 ## 可以做什么
