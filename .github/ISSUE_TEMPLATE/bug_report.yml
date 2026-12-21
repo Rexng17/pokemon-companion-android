@@ -4,12 +4,12 @@ title: "[Bug] "
 body:
   - type: markdown
     attributes:
-      value: "感谢试用！此反馈是公开的。请不要提交账号密码或设备唯一标识；图片请先遮住昵称、通知和其他个人信息。 / Reports are public. Remove personal information from optional screenshots."
+      value: "感谢试用！此反馈是公开的。请不要提交 API 密钥、账号密码或设备唯一标识；图片请先遮住昵称、通知和其他个人信息。 / Reports are public. Remove personal information from optional screenshots."
   - type: input
     id: version
     attributes:
       label: App 版本 / App version
-      placeholder: "0.7.0"
+      placeholder: "1.2.2"
     validations:
       required: true
   - type: input
@@ -29,6 +29,9 @@ body:
         - 查看状态或能力 / Status or abilities
         - 双打对战两只 / Doubles battle
         - 手动图鉴查询 / Manual lookup
+        - 浮窗与录屏 / Overlay or screen recording
+        - 自动登记 / Auto-registration
+        - 伤害计算器 / Damage calculator
         - 其他 / Other
     validations:
       required: true

@@ -6,13 +6,24 @@ An unofficial Android companion for Pokémon Champions. Check weaknesses during 
 
 [**Download the 1.2.2 preview APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk.sha256) · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.2) · [Feedback](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [简体中文](README.md)
 
-**Android 8.0+ · 45.1 MiB**. The preview uses `com.pocketdex.champions.preview`. Keep 0.7.2 or 0.10.0 installed alongside it. Each app has its own favorites and settings.
+[Permissions and privacy](PRIVACY.md#preview) · [Security reports](SECURITY.md)
+
+**Android 8.0+ · 45.1 MiB**. The installed app appears as *Type Dex Preview* and uses `com.pocketdex.champions.preview`. Keep 0.7.2 or 0.10.0 installed alongside it. Each app has its own favorites and settings.
 
 **In 1.2.2 the overlay can reach the top edge in fullscreen.** Drag the title up and release to save the position. The overlay still avoids visible system bars, the camera cutout and gesture navigation. Install over the 1.2.1 preview without uninstalling.
 
 Enable the corresponding accessibility service to scan all six team members from the box. Recognition runs on your phone without an API key. Optional DeepSeek analysis uses your own key and sends your team and public doubles data after confirmation. Your provider may charge for this request.
 
 [Previous preview 1.2.1](releases/1.2.1.md) · [Older build 0.10.0](releases/0.10.0.md) · [Older build 0.7.2](releases/0.7.2.md)
+
+## Get started with the preview
+
+1. Download the APK above and check its SHA-256 before installing. The Pokédex and manual damage calculator work without capture permissions.
+2. Enable the overlay from the home screen. Wait for the game screen to settle, then tap **Scan**. Scan again after a switch.
+3. To register your team, show all six portraits in the left column of the box and select **Auto-register 6** from the overlay tools. Long-press to check without saving.
+
+<details>
+<summary>Older builds (0.7.2 and 0.10.0)</summary>
 
 ## Features and instructions for 0.7.2
 
@@ -35,7 +46,7 @@ On top of the 0.7.2 opponent scanning, reference and popular moves, this build a
 
 It also asks for an accessibility service that **only performs fixed-coordinate taps and never reads screen text**. Low-confidence fields are marked as "to confirm" instead of being filled silently. Recognition still runs on your phone; captured frames are not saved or uploaded.
 
-Note: this is a development debug build. Its internal version name is now `0.10.0` (versionCode 22). It uses the same package ID as 0.7.2 but a different signature, so it cannot install over 0.7.2 directly. If Android reports a signature conflict, back up and uninstall the old version first (this clears local favorites and settings).
+Note: this is a development debug build. Its internal version name is now `0.10.0` (versionCode 22). It uses the same package ID as 0.7.2 but a different signature, so it cannot install over 0.7.2 directly. If Android reports a signature conflict, check the download source before uninstalling. Uninstalling clears local favorites and settings.
 
 ## Install
 
@@ -62,6 +73,8 @@ Drag the title to move the window. Pinch inside it to resize. Use **−** to col
 - Recognition may fail on unfamiliar layouts, obscured portraits or similar forms. Correct results manually when needed.
 - Version 0.7.2 has no ads and includes no advertising SDK. It opens the reference home screen directly, including on the first launch.
 - Version 0.7.2 is an early trial. Overlay permissions, gestures and capture prompts still need testing on more phones. See the [privacy notice](PRIVACY.md#english).
+
+</details>
 
 ## Feedback
 

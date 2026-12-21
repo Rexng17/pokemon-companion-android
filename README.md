@@ -1,4 +1,4 @@
-# 弱点图鉴 · TypeDex
+# TypeDex · 弱点图鉴（Android）
 
 **边玩 Pokémon Champions，边看对手弱点。**
 
@@ -6,11 +6,9 @@
 
 [**下载 1.2.2 预览版 APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk.sha256) · [更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.2) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
 
-欢迎用【腾讯文档】宝冠军助手问题收集表将问题发给我 https://docs.qq.com/form/page/DSmt0dnR6T01sVW5I
+[腾讯文档反馈表](https://docs.qq.com/form/page/DSmt0dnR6T01sVW5I) · [权限与隐私](PRIVACY.md) · [私密报告安全问题](SECURITY.md)
 
-
-
-**Android 8.0 及以上 · 约 45.1 MiB**。本版使用独立包名 `com.pocketdex.champions.preview`，可与 0.7.2、0.10.0 并排安装。无需卸载旧版，收藏和设置各自保留。
+**Android 8.0 及以上 · 约 45.1 MiB**。安装后中文名称为「弱点图鉴测试版」，使用独立包名 `com.pocketdex.champions.preview`，可与 0.7.2、0.10.0 并排安装。无需卸载旧版，收藏和设置各自保留。
 
 **1.2.2 修复浮窗无法贴顶的问题。** 全屏时向上拖动标题，松手后会保存位置。可见状态栏、挖孔和底部手势区仍会留出空间。已安装 1.2.1 预览版可直接覆盖更新。
 
@@ -20,7 +18,7 @@
 
 1. 在 App 的「悬浮助手」中开启浮窗，按提示允许「显示在其他应用上层」。
 2. 返回横屏游戏，进入选队、查看状态/能力或双打对战画面。
-3. **等画面停稳，再点浮窗上的「识别」**，按系统提示授权截取目标画面。每次只取一张画面，随后结束截屏。
+3. **等画面停稳，再点浮窗上的「识别」**，按系统提示授权截取目标画面。普通识别每次只取一帧，同一次系统授权可重复使用。
 4. 查看结果。选队/状态页读取右侧六只对手；对战页读取右上角两只对手。点卡片可以查看详情或更正。
 5. **开战、换人或形态变化后，再点一次识别。** 浮窗展示的是上次点击的结果。
 
@@ -29,7 +27,7 @@
 ## 试用前知道这些就够了
 
 - **识别范围**：目前按三种中文横屏游戏页面适配；其他布局、画面遮挡、相似形态可能识别不准。英文界面已经可用，英文游戏截图的识别仍待验证。设置入口为首页右上角「☰ → 语言 / Language」。
-- **弱点含义**：按宝可梦基础属性计算，不包含特性、道具、天气、场地或临时属性变化。它是相性速查，不是完整伤害计算器。
+- **弱点含义**：按宝可梦基础属性计算，不包含特性、道具、天气、场地或临时属性变化。要估算伤害，请切换到伤害计算器。
 - **热门四招**：来自 [Pokémon Champions Battle Data](https://championsbattledata.com/) 的双打使用率，不能代表这个对手实际携带的四招。首次查询需要联网；已有有效缓存时可离线查看。详情中的「数据说明」保留日期与统计范围。
 
 ## 用完告诉我这三件事

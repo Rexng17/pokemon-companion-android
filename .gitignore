@@ -11,3 +11,16 @@ local.properties
 .DS_Store
 
 !downloads/*.apk
+
+# Signing material, local credentials and diagnostic exports
+*.pfx
+*.pk8
+*.pem
+*.key
+*password*.txt
+keystore.properties
+signing.properties
+signing/
+secrets/
+*.log
+*.hprof
