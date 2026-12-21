@@ -2,13 +2,17 @@
 
 **边玩 Pokémon Champions，边看对手弱点。**
 
-一款正在邀请玩家试用的非官方 Android 小工具：等游戏画面停稳，点一下悬浮窗上的「识别」，就能查看对手的基础属性弱点；对战时还可以参考双打热门招式 Top 4。
+非官方 Android 助手。选队时查看六只对手的弱点，双打时在浮窗切换进攻、防守和弱点，参考伤害范围和出手顺序。
 
-[下载 0.10.0 调试包 APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [版本说明](releases/0.10.0.md) · [下载 0.7.2 试用版 APK](https://github.com/Rexng17/pokemon-companion-android/raw/refs/tags/v0.7.2/downloads/pokemon-companion-0.7.2.apk) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
+[**下载 1.2.1 预览版 APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk.sha256) · [更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.1) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
 
-**Android 8.0 及以上 · 免费试用 · 无需注册或填写 API Key · 0.7.2 约 3.7 MB / 0.10.0 调试包约 46 MB**
+**Android 8.0 及以上 · 约 45.1 MiB**。本版使用独立包名 `com.pocketdex.champions.preview`，可与 0.7.2、0.10.0 并排安装。无需卸载旧版，收藏和设置各自保留。
 
-## 能帮你做什么
+1.2.1 改进了自动登记 6 只时的选中行识别和加点补读。开启对应无障碍服务后可在盒子页使用。识别在本机完成，基础功能无需密钥。可选的 DeepSeek 分析需自备密钥，确认后会发送我方配置和公开双打参考数据，费用由个人账户承担。
+
+[旧版 0.10.0](releases/0.10.0.md) · [旧版 0.7.2](releases/0.7.2.md)
+
+## 旧版 0.7.2 功能与使用说明
 
 | 使用场景 | 你会看到什么 |
 | --- | --- |
@@ -19,7 +23,7 @@
 
 识别和图鉴查询在手机本地完成，截图不会保存或上传。浮窗可以拖动标题移动，也可以双指捏合缩放，尽量避开游戏操作区。界面支持简体中文和 English。
 
-## 0.10.0 调试包（开发中）
+## 旧版 0.10.0 调试包
 
 [下载 APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [SHA-256 校验文件](downloads/TypeDex-0.10.0-auto-register-debug.apk.sha256) · [完整更新说明](releases/0.10.0.md)
 

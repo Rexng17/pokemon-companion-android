@@ -2,13 +2,17 @@
 
 **Keep your opponent’s type weaknesses beside the game.**
 
-TypeDex is an unofficial Android companion for Pokémon Champions, now available for early testing. Wait for the game screen to settle, tap **Scan** in the overlay, and check the opponent’s base type weaknesses. In a doubles battle, you can also see the four most popular moves for each active opponent.
+An unofficial Android companion for Pokémon Champions. Check weaknesses during team selection, then switch between attack, defense and weaknesses in the doubles overlay.
 
-[Download the 0.10.0 debug APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [Release notes](releases/0.10.0.md) · [Download the 0.7.2 trial APK](https://github.com/Rexng17/pokemon-companion-android/raw/refs/tags/v0.7.2/downloads/pokemon-companion-0.7.2.apk) · [Send feedback](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [简体中文](README.md)
+[**Download the 1.2.1 preview APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk.sha256) · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.1) · [Feedback](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [简体中文](README.md)
 
-**Android 8.0+ · Free to try · No account or API key required · 0.7.2 about 3.7 MB / 0.10.0 debug build about 46 MB**
+**Android 8.0+ · 45.1 MiB**. The preview uses `com.pocketdex.champions.preview`. Keep 0.7.2 or 0.10.0 installed alongside it. Each app has its own favorites and settings.
 
-## What it does
+Version 1.2.1 improves selected-row recognition and stat point reading during automatic registration. Enable the corresponding accessibility service to scan all six team members from the box. Recognition runs on your phone without an API key. Optional DeepSeek analysis uses your own key and sends your team and public doubles data after confirmation. Your provider may charge for this request.
+
+[Older build 0.10.0](releases/0.10.0.md) · [Older build 0.7.2](releases/0.7.2.md)
+
+## Features and instructions for 0.7.2
 
 | When you use it | What you see |
 | --- | --- |
@@ -21,7 +25,7 @@ Recognition and type lookups run on your phone. Captured frames are processed in
 
 **Current scan calibration is for three Chinese landscape game layouts. English UI support does not mean English game screenshots have been validated.** Manual lookups work in either UI language.
 
-## 0.10.0 debug build (work in progress)
+## Previous 0.10.0 debug build
 
 [Download APK](downloads/TypeDex-0.10.0-auto-register-debug.apk) · [SHA-256 checksum](downloads/TypeDex-0.10.0-auto-register-debug.apk.sha256) · [Full release notes](releases/0.10.0.md)
 
