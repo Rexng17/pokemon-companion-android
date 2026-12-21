@@ -6,7 +6,9 @@
 
 [**下载 1.2.2 预览版 APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk.sha256) · [更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.2) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
 
-欢迎加QQ群反馈问题 1134547197，或者用【腾讯文档】宝冠军助手问题收集表将问题发给我 https://docs.qq.com/form/page/DSmt0dnR6T01sVW5I
+欢迎用【腾讯文档】宝冠军助手问题收集表将问题发给我 https://docs.qq.com/form/page/DSmt0dnR6T01sVW5I
+
+
 
 **Android 8.0 及以上 · 约 45.1 MiB**。本版使用独立包名 `com.pocketdex.champions.preview`，可与 0.7.2、0.10.0 并排安装。无需卸载旧版，收藏和设置各自保留。
 
