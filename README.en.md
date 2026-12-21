@@ -4,13 +4,15 @@
 
 An unofficial Android companion for Pokémon Champions. Check weaknesses during team selection, then switch between attack, defense and weaknesses in the doubles overlay.
 
-[**Download the 1.2.1 preview APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk.sha256) · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.1) · [Feedback](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [简体中文](README.md)
+[**Download the 1.2.2 preview APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk.sha256) · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.2) · [Feedback](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [简体中文](README.md)
 
 **Android 8.0+ · 45.1 MiB**. The preview uses `com.pocketdex.champions.preview`. Keep 0.7.2 or 0.10.0 installed alongside it. Each app has its own favorites and settings.
 
-Version 1.2.1 improves selected-row recognition and stat point reading during automatic registration. Enable the corresponding accessibility service to scan all six team members from the box. Recognition runs on your phone without an API key. Optional DeepSeek analysis uses your own key and sends your team and public doubles data after confirmation. Your provider may charge for this request.
+**In 1.2.2 the overlay can reach the top edge in fullscreen.** Drag the title up and release to save the position. The overlay still avoids visible system bars, the camera cutout and gesture navigation. Install over the 1.2.1 preview without uninstalling.
 
-[Older build 0.10.0](releases/0.10.0.md) · [Older build 0.7.2](releases/0.7.2.md)
+Enable the corresponding accessibility service to scan all six team members from the box. Recognition runs on your phone without an API key. Optional DeepSeek analysis uses your own key and sends your team and public doubles data after confirmation. Your provider may charge for this request.
+
+[Previous preview 1.2.1](releases/1.2.1.md) · [Older build 0.10.0](releases/0.10.0.md) · [Older build 0.7.2](releases/0.7.2.md)
 
 ## Features and instructions for 0.7.2
 

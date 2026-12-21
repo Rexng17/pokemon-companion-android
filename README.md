@@ -4,13 +4,15 @@
 
 非官方 Android 助手。选队时查看六只对手的弱点，双打时在浮窗切换进攻、防守和弱点，参考伤害范围和出手顺序。
 
-[**下载 1.2.1 预览版 APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.1/pokemon-companion-1.2.1-preview.apk.sha256) · [更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.1) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
+[**下载 1.2.2 预览版 APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.2/pokemon-companion-1.2.2-preview.apk.sha256) · [更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.2) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
 
 **Android 8.0 及以上 · 约 45.1 MiB**。本版使用独立包名 `com.pocketdex.champions.preview`，可与 0.7.2、0.10.0 并排安装。无需卸载旧版，收藏和设置各自保留。
 
-1.2.1 改进了自动登记 6 只时的选中行识别和加点补读。开启对应无障碍服务后可在盒子页使用。识别在本机完成，基础功能无需密钥。可选的 DeepSeek 分析需自备密钥，确认后会发送我方配置和公开双打参考数据，费用由个人账户承担。
+**1.2.2 修复浮窗无法贴顶的问题。** 全屏时向上拖动标题，松手后会保存位置。可见状态栏、挖孔和底部手势区仍会留出空间。已安装 1.2.1 预览版可直接覆盖更新。
 
-[旧版 0.10.0](releases/0.10.0.md) · [旧版 0.7.2](releases/0.7.2.md)
+自动登记 6 只需要开启对应的无障碍服务。识别在本机完成，基础功能无需密钥。可选的 DeepSeek 分析需自备密钥，确认后会发送我方配置和公开双打参考数据，费用由个人账户承担。
+
+[旧版 1.2.1](releases/1.2.1.md) · [旧版 0.10.0](releases/0.10.0.md) · [旧版 0.7.2](releases/0.7.2.md)
 
 ## 旧版 0.7.2 功能与使用说明
 
