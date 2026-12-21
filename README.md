@@ -1,45 +1,41 @@
-# TypeDex · 弱点图鉴（Android）
+# TypeDex · 弱点图鉴
 
-**边玩 Pokémon Champions，边看对手弱点。**
+《宝可梦冠军》非官方 Android 助手。选队时看对手六只的弱点，双打时对比双方伤害和出手顺序，换人后点一次就能重新识别。
 
-非官方 Android 助手。选队时查看六只对手的弱点，双打时在浮窗切换进攻、防守和弱点，参考伤害范围和出手顺序。
+**[下载 1.2.3 预览版 APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk)**　[更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.3) · [SHA-256 校验](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk.sha256) · [English](README.en.md)
 
-[**下载 1.2.3 预览版 APK**](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk.sha256) · [更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.3) · [反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [English](README.en.md)
+Android 8.0 及以上 · 约 45.1 MiB · 安装后显示为「弱点图鉴测试版」。已安装同签名预览版可直接覆盖更新，无需卸载。
 
-[腾讯文档反馈表](https://docs.qq.com/form/page/DSmt0dnR6T01sVW5I) · [权限与隐私](PRIVACY.md) · [私密报告安全问题](SECURITY.md)
+## 可以做什么
 
-**Android 8.0 及以上 · 约 45.1 MiB**。安装后中文名称为「弱点图鉴测试版」，使用独立包名 `com.pocketdex.champions.preview`，可与 0.7.2、0.10.0 并排安装。无需卸载旧版，收藏和设置各自保留。
+| 使用场景 | 助手能帮你看什么 |
+| --- | --- |
+| 选队 | 一次识别右侧六只对手，按画面顺序列出 2 倍和 4 倍弱点。支持异色识别，认错时可以手动更正。 |
+| 双打对战 | 在「进攻」「防守」「弱点」之间切换。比较我方招式对两个目标的伤害，查看对手可能造成的最高伤害和速度参考。 |
+| 伤害计算 | 切换 Mega 形态，调整加点、性格、特性、道具、天气和场地，比较不同配置的伤害范围。 |
+| 队伍管理 | 从游戏盒子登记我方六只，最多保存 8 支队伍。切换队伍后，浮窗和计算器会跟着更新。 |
+| 查资料 | 离线查图鉴和属性相性，联网刷新双打排行、常用招式和加点。 |
 
-**1.2.3 预览版已关闭诊断日志。** 设置和浮窗中已移除导出入口。可直接覆盖安装 1.2.2 预览版，首次启动时自动清理旧日志缓存，保留队伍、收藏、设置和已导出的文件。
+## 第一次使用
 
-自动登记 6 只需要开启对应的无障碍服务。识别在本机完成，基础功能无需密钥。可选的 DeepSeek 分析需自备密钥，确认后会发送我方配置和公开双打参考数据，费用由个人账户承担。
+1. **打开浮窗。** 在首页点「打开浮窗助手」，按系统提示允许显示在其他应用上层。
+2. **识别对手。** 回到横屏游戏，等选队页右侧六只或对战页右上角两只显示完整，点「识别」。首次使用时按提示授权截屏。
+3. **查看结果。** 选队页直接看弱点。双打时，先选好我方出战成员，再看「进攻」和「防守」。开战、换人或形态变化后再点一次「识别」。
 
-## 第一局怎么用
+拖动标题可以移动浮窗，双指捏合可以缩放。点「−」收起，点「⋯」可手动查询、导入截图或关闭浮窗。
 
-1. 在 App 的「悬浮助手」中开启浮窗，按提示允许「显示在其他应用上层」。
-2. 返回横屏游戏，进入选队、查看状态/能力或双打对战画面。
-3. **等画面停稳，再点浮窗上的「识别」**，按系统提示授权截取目标画面。普通识别每次只取一帧，同一次系统授权可重复使用。
-4. 查看结果。选队/状态页读取右侧六只对手；对战页读取右上角两只对手。点卡片可以查看详情或更正。
-5. **开战、换人或形态变化后，再点一次识别。** 浮窗展示的是上次点击的结果。
+### 想用自己的配招算伤害？
 
-拖动标题可移动浮窗；两指在浮窗内捏合可缩小、张开可放大。「−」收起；「⋯」可手动查询、导入截图或关闭。横竖屏分别记住大小和位置。
+在游戏盒子里让左侧六名队员完整显示，打开浮窗「⋯ → 自动登记 6 只」，按提示开启对应的无障碍服务。**轻点登记，长按只核对。** 完成后到「伤害计算器 → 我方」核对招式和加点，手动补齐道具。也可以直接在计算器里录入队伍。
 
-## 试用前知道这些就够了
+对手只剩半血时，点「进攻」页目标下方的 HP，切到 50% 查看击倒和集火提示。点速度条可调整天气、场地和双墙等临场条件，重新识别后复位。
 
-- **识别范围**：目前按三种中文横屏游戏页面适配；其他布局、画面遮挡、相似形态可能识别不准。英文界面已经可用，英文游戏截图的识别仍待验证。设置入口为首页右上角「☰ → 语言 / Language」。
-- **弱点含义**：按宝可梦基础属性计算，不包含特性、道具、天气、场地或临时属性变化。要估算伤害，请切换到伤害计算器。
-- **热门四招**：来自 [Pokémon Champions Battle Data](https://championsbattledata.com/) 的双打使用率，不能代表这个对手实际携带的四招。首次查询需要联网；已有有效缓存时可离线查看。详情中的「数据说明」保留日期与统计范围。
+## 使用提示
 
-## 用完告诉我这三件事
+- 画面识别主要适配中文横屏界面。头像被挡时，先移开浮窗或录屏计时器再试。Android 11 及以上可在「⋯」里开启「录屏兼容」。
+- 弱点按基础属性计算。对手配招和速度取自常用配置，实际结果还会受特性、道具和场上条件影响。
+- 截图在手机本地处理。手动查图鉴、算伤害无需开启浮窗或无障碍服务。可选的 DeepSeek 队伍分析需自备密钥，确认后才发送我方配置和公开对战资料，可能产生费用。
 
-**能不能顺利安装？常见对手认得准不准？浮窗会不会挡住操作？**
+[反馈问题](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) · [腾讯文档反馈表](https://docs.qq.com/form/page/DSmt0dnR6T01sVW5I) · [权限与隐私](PRIVACY.md) · [私密报告安全问题](SECURITY.md) · [资料来源与许可](CREDITS.md)
 
-欢迎在 [Issues](https://github.com/Rexng17/pokemon-companion-android/issues/new/choose) 提交问题或建议。请写上手机型号、Android 版本、App 版本、出现问题的页面，以及具体操作。截图是可选的，提交前请遮住昵称和通知等个人信息。没有 GitHub 账号也可以把这些信息发给分享此工具的人，由对方转交。
-
-后续版本会继续放在 [Releases](https://github.com/Rexng17/pokemon-companion-android/releases)。目前需手动下载更新；同包名、同签名且版本号合适时可覆盖安装。遇到签名冲突先反馈，卸载会清除本地收藏和设置。
-
-## 来源与声明
-
-这是独立的非官方爱好者工具，与 Pokémon、Nintendo、Creatures、GAME FREAK 或 The Pokémon Company 没有关联或官方背书。相关角色、图像和商标归各自权利人所有。
-
-图鉴整理自神奇宝贝百科和 PokéAPI，双打招式统计来自 Pokémon Champions Battle Data。具体来源、许可和修改说明见 [CREDITS.md](CREDITS.md)。本仓库用于发布试用安装包、使用说明和收集反馈；没有为第三方资料授予额外使用权。
+反馈时请写明机型、Android 版本和操作步骤。截图请先遮住昵称、通知等个人信息。
