@@ -1,6 +1,6 @@
 # TypeDex · 权限与隐私 / Permissions and privacy
 
-## 1.2.2 预览版
+## 1.2.3 预览版
 
 查询图鉴和手动计算伤害无需开启悬浮窗、屏幕共享或无障碍服务。可在 Android 设置中撤销已授予的权限。
 
@@ -12,13 +12,13 @@
 | 双打统计 | 刷新排行和招式会按赛季或宝可梦编号向 `championsbattledata.com` 请求数据。 |
 | DeepSeek 分析 | 仅在确认发送后，手机才会向 `api.deepseek.com` 发送我方配置、可选形态、候选招式和公开双打参考数据，不包含截图或登记的对手。分析可能调用联网搜索并产生费用。个人密钥由 Android Keystore 管理的密钥加密保存，可在应用内删除。撤销密钥需到服务商处操作。 |
 
-队伍、收藏和设置保存在本机。导出诊断日志后，请检查内容再决定是否分享。公开 Issues、QQ 群和第三方表单均不适合提交密钥或个人信息。安全问题请[私密报告](SECURITY.md)。
+队伍、收藏和设置保存在本机。1.2.3 预览版不记录或导出诊断日志。升级后首次启动会清理应用内的旧日志缓存，之前手动导出的文件由你自行保管。公开 Issues、QQ 群和第三方表单均不适合提交密钥或个人信息。安全问题请[私密报告](SECURITY.md)。
 
 ## Preview
 
-In version 1.2.2, manual lookups and calculations work without screen capture or accessibility access. The overlay uses a foreground service. A capture session can be reused for scans. Images are processed in memory on the device. Team registration taps six rows using an accessibility service. An optional, separate screenshot service supports recording on Android 11 and later.
+In version 1.2.3, manual lookups and calculations work without screen capture or accessibility access. The overlay uses a foreground service. A capture session can be reused for scans. Images are processed in memory on the device. Team registration taps six rows using an accessibility service. An optional, separate screenshot service supports recording on Android 11 and later.
 
-Refreshing doubles data contacts `championsbattledata.com`. After confirmation, DeepSeek analysis sends your team, possible forms, moves and public doubles data to `api.deepseek.com`. Screenshots and registered opponents stay out of the request. Web search and provider charges may apply. Your key is encrypted on the device. Revoke it with the provider if exposed. Review exported files before sharing them and [report security issues privately](SECURITY.md).
+Refreshing doubles data contacts `championsbattledata.com`. After confirmation, DeepSeek analysis sends your team, possible forms, moves and public doubles data to `api.deepseek.com`. Screenshots and registered opponents stay out of the request. Web search and provider charges may apply. Your key is encrypted on the device. Revoke it with the provider if exposed. The 1.2.3 preview disables diagnostic logging and export. The first launch clears old cached logs. Files you previously exported remain where you saved them. [Report security issues privately](SECURITY.md).
 
 ---
 
