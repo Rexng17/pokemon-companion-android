@@ -2,11 +2,11 @@
 
 《宝可梦冠军》非官方 Android 助手。选队时看对手六只的弱点，双打时对比双方伤害和出手顺序，换人后点一次就能重新识别。
 
-**[下载 1.2.3 预览版 APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk)**　[更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.3) · [SHA-256 校验](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk.sha256) · [English](README.en.md)
+**[下载 1.3.0 预览版 APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.3.0/pokemon-companion-1.3.0-preview.apk)**　[更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.3.0) · [SHA-256 校验](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.3.0/pokemon-companion-1.3.0-preview.apk.sha256) · [English](README.en.md)
 
-夸克链接：https://pan.quark.cn/s/1c5845cc69ce
+夸克备用链接（版本可能不同，请优先从上方 GitHub 下载） https://pan.quark.cn/s/1c5845cc69ce
 
-Android 8.0 及以上 · 约 45.1 MiB · 安装后显示为「弱点图鉴测试版」。已安装同签名预览版可直接覆盖更新，无需卸载。
+Android 8.0 及以上 · 约 68.5 MiB · 安装后显示为「弱点图鉴测试版」。已安装同签名预览版可直接覆盖更新，无需卸载。
 
 ## 可以做什么
 
@@ -28,7 +28,7 @@ Android 8.0 及以上 · 约 45.1 MiB · 安装后显示为「弱点图鉴测试
 
 ### 想用自己的配招算伤害？
 
-在游戏盒子里让左侧六名队员完整显示，打开浮窗「⋯ → 自动登记 6 只」，按提示开启对应的无障碍服务。**轻点登记，长按只核对。** 完成后到「伤害计算器 → 我方」核对招式和加点，手动补齐道具。也可以直接在计算器里录入队伍。
+在游戏盒子里让左侧六名队员完整显示，打开浮窗「⋯ → 自动登记 6 只」，按提示开启对应的无障碍服务。扫描时保持画面稳定。招式和特性会在手机上用两套文字识别模型核对。**轻点后先预览，点「确认登记」才保存。长按只核对。** 如果少了招式或特性，点「重新识别异常项」。完成后可到「伤害计算器 → 我方」手动补齐道具。也可以直接在计算器里录入队伍。
 
 对手只剩半血时，点「进攻」页目标下方的 HP，切到 50% 查看击倒和集火提示。点速度条可调整天气、场地和双墙等临场条件，重新识别后复位。
 

@@ -2,9 +2,9 @@
 
 An unofficial Android companion for Pokémon Champions. Check all six opposing Pokémon at team preview, then compare damage and Speed in doubles without leaving the game.
 
-**[Download the 1.2.3 preview APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk)** · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.2.3) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.2.3/pokemon-companion-1.2.3-preview.apk.sha256) · [简体中文](README.md)
+**[Download the 1.3.0 preview APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.3.0/pokemon-companion-1.3.0-preview.apk)** · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.3.0) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.3.0/pokemon-companion-1.3.0-preview.apk.sha256) · [简体中文](README.md)
 
-Android 8.0+ · 45.1 MiB · The app appears as **Type Dex Preview**. Install over an existing preview signed with the same certificate to keep your teams and favorites.
+Android 8.0+ · 68.5 MiB · The app appears as **Type Dex Preview**. Install over an existing preview signed with the same certificate to keep your teams and favorites.
 
 ## Features
 
@@ -26,7 +26,7 @@ Drag the title to move the overlay, pinch to resize it and tap **−** to collap
 
 ### Use your own moves
 
-In the game box, make sure the six team rows on the left are visible. Tap **⋯ → Auto register 6** and enable the requested accessibility service. Tap to register or hold to check without saving. Review moves and stat points in the calculator and set held items manually. You can also enter a team by hand.
+In the game box, make sure the six team rows on the left are visible. Tap **⋯ → Auto register 6** and enable the requested accessibility service. Keep the screen steady as two offline readers check moves and abilities. Tap to preview, retry uncertain entries, then confirm to save. Hold to check without saving. Set held items manually in the calculator. You can also enter a team by hand.
 
 For a target at half health, tap its HP on the Attack page until it reads 50%. Check the knockout and combined attack indicators. Tap the Speed bar to adjust weather, terrain and screens. The next scan resets these conditions.
 

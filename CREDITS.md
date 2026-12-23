@@ -1,6 +1,6 @@
 # 资料来源与第三方说明 / Credits
 
-TypeDex 1.2.3 · Android
+TypeDex 1.3.0 · Android
 
 ## 图鉴与属性 / Reference data
 
@@ -30,6 +30,9 @@ The APK includes the MIT license notices for Smogon Damage Calculator and Pokém
 Pokémon portraits originate from 52Poké Wiki; type-icon references were obtained from Pokémon Champions Battle Data. Characters, game artwork and trademarks belong to their respective rights holders. This fan tool is unofficial and has no official endorsement. This notice does not grant redistribution or commercial rights to those assets.
 
 ## Android 组件 / Android components
+
+- [PP-OCRv6 Small](https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/tree/b8f84f0b80c529de40b4fbb3544b84fa7233a513) 用于离线读取招式和特性。内置原始 ONNX 模型，字符表提取自同版配置文件。[Apache-2.0](notices/Apache-2.0.txt) · The ONNX model is unmodified. The character list is extracted from its configuration.
+- [ONNX Runtime Android 1.23.2](https://github.com/microsoft/onnxruntime/tree/v1.23.2) · [MIT](notices/ONNXRuntime-LICENSE.txt) · [第三方声明 / Third-party notices](notices/ONNXRuntime-ThirdPartyNotices.txt)
 
 - [AndroidX Core 1.2.0](https://developer.android.com/jetpack/androidx/releases/core)，Copyright The Android Open Source Project，Apache-2.0：[许可文本](notices/Apache-2.0.txt)。
 - [Google ML Kit Text Recognition](https://developers.google.com/ml-kit/vision/text-recognition/v2/android) 用于设备端中文文字识别。Chinese text recognition runs on the device.
