@@ -1,6 +1,6 @@
 # 资料来源与第三方说明 / Credits
 
-TypeDex 1.3.0 · Android
+TypeDex 1.5.9 · Android
 
 ## 图鉴与属性 / Reference data
 
