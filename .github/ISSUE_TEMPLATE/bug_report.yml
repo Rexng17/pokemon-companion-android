@@ -4,12 +4,12 @@ title: "[Bug] "
 body:
   - type: markdown
     attributes:
-      value: "感谢试用！此反馈是公开的。请不要提交 API 密钥、账号密码或设备唯一标识；图片请先遮住昵称、通知和其他个人信息。 / Reports are public. Remove personal information from optional screenshots."
+      value: "此反馈是公开的。请勿上传完整日志、密钥、密码或设备唯一标识。截图请遮住昵称和通知。 / Reports are public. Keep full logs, keys, passwords and device IDs private. Redact personal information in screenshots."
   - type: input
     id: version
     attributes:
       label: App 版本 / App version
-      placeholder: "1.5.9"
+      placeholder: "1.6.1 (54)"
     validations:
       required: true
   - type: input
@@ -27,11 +27,13 @@ body:
         - 安装或启动 / Installation or launch
         - 选队六只 / Team selection
         - 查看状态或能力 / Status or abilities
-        - 双打对战两只 / Doubles battle
+        - 单打对战 / Singles battle
+        - 双打对战 / Doubles battle
         - 手动图鉴查询 / Manual lookup
         - 浮窗与录屏 / Overlay or screen recording
         - 自动登记 / Auto-registration
         - 伤害计算器 / Damage calculator
+        - 导出诊断日志 / Diagnostic log export
         - 其他 / Other
     validations:
       required: true
@@ -46,4 +48,4 @@ body:
     id: extra
     attributes:
       label: 补充信息（可选） / Optional details
-      description: "可说明游戏语言、横竖屏、网络状态，或添加已遮住个人信息的截图。 / Game language, orientation, network status or a redacted screenshot."
+      description: "可说明单打或双打、游戏语言、横屏分辨率和是否开启录屏兼容。无需提供日志。如愿分享，请检查内容后仅摘录相关几行。 / Include format, game language, landscape resolution and recording mode if relevant. Logs are optional. Review and share only relevant lines."

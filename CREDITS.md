@@ -1,6 +1,6 @@
 # 资料来源与第三方说明 / Credits
 
-TypeDex 1.5.9 · Android
+TypeDex 1.6.1 · Android
 
 ## 图鉴与属性 / Reference data
 
@@ -9,13 +9,13 @@ TypeDex 1.5.9 · Android
 
 52Poké Wiki contributors provide the Champions roster, form and type text under CC BY-NC-SA 3.0. The 2026-12-05 snapshot was selected and transformed into offline lookup data and name mappings; those adaptations retain the same license. PokéAPI supplies multilingual names and type relations under BSD-3-Clause. These data licenses do not grant rights to Pokémon artwork or trademarks.
 
-## 双打统计 / Doubles statistics
+## 单打与双打统计 / Singles and doubles statistics
 
-[Pokémon Champions Battle Data](https://championsbattledata.com/) 提供双打排行、常用招式和加点参考。应用内含部分统计快照，可联网刷新。统计不代表当前对手的真实配招。
+[Pokémon Champions Battle Data](https://championsbattledata.com/) 提供单打和双打排行、常用招式和加点参考。应用按赛制分别保存部分统计快照，可联网刷新。热门配置仅供估算，实际对手可能采用其他配招。
 
 [API 文档](https://championsbattledata.com/api_guide) · [API 使用规则](https://championsbattledata.com/api-rules/)
 
-Pokémon Champions Battle Data supplies rankings, move usage and common stat spreads. The app includes reference snapshots and can refresh statistics online. Popular builds are estimates for the opponent.
+Pokémon Champions Battle Data supplies rankings, move usage and common stat spreads for singles and doubles. Each format has its own offline snapshot. You can refresh the statistics online. An opponent’s actual build may differ.
 
 ## 伤害计算 / Damage calculation
 
