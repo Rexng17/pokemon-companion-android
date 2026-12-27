@@ -1,6 +1,6 @@
 # TypeDex · 权限与隐私 / Permissions and privacy
 
-## 1.6.1 预览版
+## 1.7.3 预览版
 
 查询图鉴和手动计算伤害无需开启悬浮窗、屏幕共享或无障碍服务。可在 Android 设置中撤销已授予的权限。
 
@@ -25,7 +25,7 @@
 
 ## Preview
 
-In version 1.6.1, manual lookups and calculations work without screen capture or accessibility access. The overlay uses a foreground service. A capture session can be reused for scans. Images are processed in memory on the device. Team registration taps six rows using an accessibility service. PaddleOCR and ML Kit check moves and abilities on the device. On Android 11 and later, one Accessibility switch grants both gestures and screenshots. The service captures full-screen frames only when you enable recording mode in the app and request a scan or registration. It does not subscribe to accessibility events or read window nodes. On Android 8–10 the service only dispatches team registration gestures. Standard scans use Android screen sharing.
+In version 1.7.3, manual lookups and calculations work without screen capture or accessibility access. The overlay uses a foreground service. A capture session can be reused for scans. Images are processed in memory on the device. Team registration taps six rows using an accessibility service. PaddleOCR and ML Kit check moves and abilities on the device. On Android 11 and later, one Accessibility switch grants both gestures and screenshots. The service captures full-screen frames only when you enable recording mode in the app and request a scan or registration. It does not subscribe to accessibility events or read window nodes. On Android 8–10 the service only dispatches team registration gestures. Standard scans use Android screen sharing.
 
 Rankings, move suggestions and opponent details query `championsbattledata.com` by format, season or Pokémon ID. The app filters move suggestions locally. After confirmation, DeepSeek analysis sends your team, possible forms, moves and public data for your format to `api.deepseek.com`. Screenshots, diagnostic logs and registered opponents stay out of the request. Web search and provider charges may apply. Your key is encrypted on the device. Revoke it with the provider if exposed. [Report security issues privately](SECURITY.md).
 

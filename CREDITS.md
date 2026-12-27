@@ -1,6 +1,6 @@
 # 资料来源与第三方说明 / Credits
 
-TypeDex 1.6.1 · Android
+TypeDex 1.7.3 · Android
 
 ## 图鉴与属性 / Reference data
 
@@ -24,6 +24,10 @@ Pokémon Champions Battle Data supplies rankings, move usage and common stat spr
 The APK includes the MIT license notices for Smogon Damage Calculator and Pokémon Showdown.
 
 ## 图像与商标 / Images and trademarks
+
+异色头像的离线匹配模板取样自[神奇宝贝百科](https://wiki.52poke.com/)的 Pokémon Champions 异色菜单图标。APK 仅包含用于识别的采样数据，未包含这批异色原图。
+
+Offline recognition templates use sampled colors from the shiny Pokémon Champions menu icons on [52Poké Wiki](https://wiki.52poke.com/). The original shiny PNGs are excluded from the APK.
 
 宝可梦头像来源为神奇宝贝百科；识别所用属性图标由 Pokémon Champions Battle Data 网站提供。相关角色、游戏图像与商标归 Pokémon / Nintendo / Creatures / GAME FREAK 等各自权利人所有。本工具为独立非官方作品，没有官方背书；本说明不构成这些素材的再许可或商业使用授权。
 

@@ -2,13 +2,20 @@
 
 《宝可梦冠军》非官方 Android 助手。单打和双打都能在选队时查看对手弱点和首发建议，对战时比较双方伤害、出手顺序和后排换入风险。
 
-**[下载 1.6.1 预览版 APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.6.1/pokemon-companion-1.6.1-preview.apk)**　[更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.6.1) · [SHA-256 校验](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.6.1/pokemon-companion-1.6.1-preview.apk.sha256) · [English](README.en.md)
+**[下载 1.7.3 预览版 APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.7.3/pokemon-companion-1.7.3-preview.apk)**　[更新说明](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.7.3) · [SHA-256 校验](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.7.3/pokemon-companion-1.7.3-preview.apk.sha256) · [English](README.en.md)
 
 夸克备用链接（版本可能不同，请优先从上方 GitHub 下载） https://pan.quark.cn/s/1c5845cc69ce
 
-Android 8.0 及以上 · 约 68.6 MiB · 版本 1.6.1（54）· 安装后显示为「弱点图鉴测试版」。已安装同签名预览版可直接覆盖更新，无需卸载。
+Android 8.0 及以上 · 约 69.6 MiB · 版本 1.7.3（58）· 安装后显示为「弱点图鉴测试版」。已安装同签名预览版可直接覆盖更新，无需卸载。
 
 **先选赛制**　在首页、浮窗「⋯」或计算器里切换单打和双打。切换后重新识别当前画面即可，已登记的队伍会保留。
+
+## 1.7.3 更新
+
+- **双打速览**　选好四只后再识别一次。进入对战后点「速览」，同时看进攻、场上威胁和后排换入建议。点卡片查看详情。
+- **后排联防**　在「防守 → 联防」分别查看后排对两名对手热门前四招的弱点、抵抗和免疫。点队员展开逐招倍率，实际配招可能不同。
+- **集火提示**　在「进攻」点同一列的两招，调整目标剩余 HP，看两只一起攻击能否击倒。
+- **异色识别**　盒子、选队和对战加入离线异色头像匹配，并用同一帧的局部细节复核。相似形态仍需手动核对，识别结果不能用来判断是否闪光。
 
 ## 可以做什么
 
@@ -43,7 +50,8 @@ Android 8.0 及以上 · 约 68.6 MiB · 版本 1.6.1（54）· 安装后显示�
 
 - 画面识别主要适配中文横屏界面。黑边、遮挡或相似头像仍可能造成漏读或误认。先移开浮窗或录屏计时器再试，必要时手动更正。
 - Android 11 及以上，自动登记和录屏兼容共用「弱点图鉴测试版」无障碍开关。旧版只开启过录屏兼容服务的用户需重新开启此开关。需要边录屏边识别时，再到浮窗「⋯」开启「录屏兼容」。
-- 「防守」按满血比例比较换入承伤。请先核对「本局」名单和倒下标记，换人前还要看剩余 HP。
+- 单打「防守」按满血比例估算承伤，双打「联防」比较招式属性和倍率。请先核对「本局」名单和倒下标记。
+- 折叠屏展开后，接近方形的游戏画面或较宽的上下黑边可能导致漏读、误认。建议先用外屏横屏识别。
 - 弱点按基础属性计算。对手配招和速度取自常用配置，实际结果还会受特性、道具和场上条件影响。
 - 截图在手机本地处理。手动查图鉴、算伤害无需开启浮窗或无障碍服务。可选的 DeepSeek 队伍分析需自备密钥，确认后才发送我方配置和公开对战资料，可能产生费用。
 

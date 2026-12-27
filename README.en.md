@@ -2,11 +2,18 @@
 
 An unofficial Android companion for Pokémon Champions. Check the opposing team at preview, then compare damage, Speed and switch-in risks in singles or doubles without leaving the game.
 
-**[Download the 1.6.1 preview APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.6.1/pokemon-companion-1.6.1-preview.apk)** · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.6.1) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.6.1/pokemon-companion-1.6.1-preview.apk.sha256) · [简体中文](README.md)
+**[Download the 1.7.3 preview APK](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.7.3/pokemon-companion-1.7.3-preview.apk)** · [Release notes](https://github.com/Rexng17/pokemon-companion-android/releases/tag/v1.7.3) · [SHA-256](https://github.com/Rexng17/pokemon-companion-android/releases/download/v1.7.3/pokemon-companion-1.7.3-preview.apk.sha256) · [简体中文](README.md)
 
-Android 8.0+ · 68.6 MiB · Version 1.6.1 (54) · The app appears as **Type Dex Preview**. Install over an existing preview signed with the same certificate to keep your teams and favorites.
+Android 8.0+ · 69.6 MiB · Version 1.7.3 (58) · The app appears as **Type Dex Preview**. Install over an existing preview signed with the same certificate to keep your teams and favorites.
 
 **Choose your format**　Switch between singles and doubles on the home screen, in the overlay’s **⋯** menu or in the calculator. Scan again after switching. Your registered teams stay saved.
+
+## New in 1.7.3
+
+- **Doubles at a glance.** After selecting four Pokémon, scan the team preview again. In battle, tap **Quick** to compare attacks, threats and switch-ins. Tap a card for details.
+- **Switch-in coverage.** Under **Defend → Cover**, check weaknesses, resistances and immunities against each foe’s four most popular moves. Tap a teammate to see the multipliers. Actual moves may differ.
+- **Combined attacks.** Tap two moves in the same column on the **Attack** page. Adjust the target’s remaining HP to check the knockout estimate.
+- **Shiny portraits.** Box, team preview and battle scans now use offline color templates and same-frame details. Check similar forms manually. The app identifies Pokémon and forms without determining shiny status.
 
 ## Features
 
@@ -41,7 +48,8 @@ For a target at half health, tap its HP on the Attack page until it reads 50%. C
 
 - Recognition is tuned for the Chinese game interface in landscape. Black bars, obstructions and similar portraits can still cause missed or incorrect matches. Move floating controls away, rescan and correct matches manually if needed.
 - On Android 11 and later, auto registration and recording mode share one Accessibility switch. If you used only the old recording service, enable **Type Dex Preview** in Accessibility. To scan during a recording, also turn on recording mode in **⋯**.
-- Check your roster and mark any Pokémon that have fainted before comparing switch-ins. Damage estimates use full HP, so check remaining HP as well.
+- Check your roster and mark any Pokémon that have fainted before comparing switch-ins. Singles estimates use full HP. Doubles coverage compares move types and multipliers.
+- Scans can fail or misidentify portraits on nearly square foldable displays. Use the outer screen in landscape if needed.
 - Type weaknesses use base typing. Opponent moves and Speed are estimates based on popular builds. Items, abilities and field conditions can change the outcome.
 - Screenshots are processed on your phone. Manual lookups and calculations require no overlay or accessibility access. Optional DeepSeek team analysis uses your own API key and sends your team and public battle data only after confirmation. Provider charges may apply.
 
