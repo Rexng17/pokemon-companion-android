@@ -9,7 +9,7 @@ body:
     id: version
     attributes:
       label: App 版本 / App version
-      placeholder: "1.7.3 (58)"
+      placeholder: "1.7.5 (60)"
     validations:
       required: true
   - type: input

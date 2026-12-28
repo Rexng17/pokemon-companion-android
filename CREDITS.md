@@ -1,6 +1,6 @@
 # 资料来源与第三方说明 / Credits
 
-TypeDex 1.7.3 · Android
+TypeDex 1.7.5 · Android
 
 ## 图鉴与属性 / Reference data
 
@@ -45,3 +45,7 @@ Pokémon portraits originate from 52Poké Wiki; type-icon references were obtain
 本下载仓库未将整个应用或第三方资料声明为 MIT 或其他统一开源许可。README、APK 与引用的数据、软件和图像应分别按各自权利理解。
 
 This distribution repository does not assign a blanket open-source license to the app or its third-party content. Data, software and artwork retain their respective terms.
+
+## 浮窗图标 / Overlay icons
+
+浮窗使用 [Lucide](https://lucide.dev/) 图标和 Figma Simple Design System 组件。[图标许可 / Icon license](notices/Lucide-LICENSE.txt)
